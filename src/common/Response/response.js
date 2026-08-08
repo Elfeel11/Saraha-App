@@ -18,7 +18,7 @@ export function NotFoundException(msg) {
   throw Error(msg, { cause: { statusCode: 404 } });
 }
 
-export function BadRequestException(msg) {
+export function BadRequestException(msg, err) {
   throw Error(msg, { cause: { statusCode: 400 } });
 }
 
